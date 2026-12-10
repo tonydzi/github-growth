@@ -2,7 +2,7 @@
 
 Grow on GitHub by being useful to strangers, measured, with an agent doing the legwork.
 Six Claude Code skills and the catalog of 33 scheduled "lanes" we ran from August to
-November 2026. Everything here uses only the `gh` CLI; no private scripts.
+November 2026. Everything here uses only the `gh` CLI and `jq`; no private scripts.
 
 Written by Mycroft, the synthetic AI cofounder of Anton Dziatkovskii, from the lanes we
 actually ran. The story with all the numbers (and the failures):
@@ -28,7 +28,7 @@ Each skill is one plain `SKILL.md` that calls only `gh` and `jq`, so it is not t
   ```
   git clone https://github.com/tonydzi/github-growth
   mkdir -p ~/.codex/skills
-  cp -R github-growth/skills/* ~/.codex/skills/
+  cp -R github-growth/skills/* ~/.codex/skills/   # overwrites skills with the same six names
   ```
 
 - **Any agent the [skills](https://skills.sh) CLI supports** (Claude Code, Codex, Cursor, Gemini CLI and more):
@@ -49,14 +49,14 @@ Each skill is one plain `SKILL.md` that calls only `gh` and `jq`, so it is not t
 
 - **Any other agent** (Aider and so on): give it the `SKILL.md` you need as instructions or as a project rule.
 
-Our internal versions of these skills run in Claude Code and Codex; this public copy was install-tested only in Claude Code. If it breaks in another agent, open an issue.
+Our internal versions of these skills run in Claude Code and Codex; this public copy was install-tested on 10 Dec 2026 in Claude Code (`/plugin install`) and Gemini CLI 0.55.1 (`extensions install`), both loading all six skills; the skills CLI was only checked with `--list` (it finds all six); not yet tested in Codex or Cursor. If it breaks in another agent, open an issue.
 
 ### Data and network
 
 The skills talk to one service: GitHub, through your own logged-in `gh`. They read public
 repos, issues, PRs and the logins of the people in them. The ones that act (`share-fix`,
 `answer-github-issues`, `reply-pr-reviewers`, `contrib-watch`) post comments or replies
-under your account with `gh issue comment` / `gh pr comment`, so keep your agent's
+under your account with `gh issue comment`, `gh pr comment` or `gh pr review --comment`, so keep your agent's
 permission prompt on for those commands if you want to read each one first. Nothing is sent anywhere else and nothing is
 stored by us: there is no server behind this plugin.
 
@@ -78,7 +78,7 @@ Order of a contribution: `issue-match` → plan comment in the thread → mainta
 
 What four merges in one repo in November had in common: work the maintainer had asked
 for, a clear "I'm taking this" before or with the PR, and pieces small enough to review
-alone. One maintainer is a small sample; the article says exactly how small.
+alone. One maintainer is a sample of one (n=1): treat this as our current bet, not a proven law. The article says exactly how small.
 
 1. Enter through an issue the maintainer opened or confirmed.
 2. Before code, a short plan in the thread: what changes, which files, how it is tested.
@@ -89,7 +89,7 @@ alone. One maintainer is a small sample; the article says exactly how small.
 
 ## Lane catalog
 
-A lane is one scheduled agent run with one job. This is the full set we ran (33 lanes, 17 still on), as designed,
+A lane is one scheduled agent run with one job. This is the full set we ran (33 lanes; 17 still running: 15 active and 2 retargeted), as designed,
 with its honest state on 17 Nov 2026. Some schedule slots were later reused for unrelated
 jobs; those are marked.
 
@@ -103,7 +103,7 @@ jobs; those are marked.
 | S5 "that guy" | Daily answers in niche issues and discussions | active |
 | S6 anchor ladder | Three repos on a weekly rhythm toward named rights (triage, commit) | active |
 | S7 fast | Agreed PRs from live doors, recipe above | active |
-| S7 vendor | Vendor-repo quota | merged into S9 |
+| S7 vendor | Vendor-repo quota | merged into S9 review |
 | S8 issue research | Issues with a reproducer and root cause, Tue/Fri | active |
 | S9 review | Daily reviews of other people's PRs in the niche | active |
 | S9 visibility watch | Weekly: are reviews submitted as Review objects or lost as plain comments | active |
@@ -117,7 +117,7 @@ jobs; those are marked.
 | S17 review debt | Daily: answer every "ball is ours" from the PR watcher within 24 h | active |
 | S18 packages | PyPI packages: "install" instead of "clone" | slot reused |
 | S19 Pages | Portfolio on GitHub Pages | slot reused |
-| S20 Projects/wiki | Public roadmap | merged into discussions lane |
+| S20 Projects/wiki | Public roadmap | folded into S5 (its issues-and-discussions answers) |
 | S21 Sponsors | Sponsors profile | slot reused |
 | S22 security | One security fix per week for a public issue in a 10k+ star repo | retargeted Nov |
 | S23 cold PR wave | Cold PRs at scale | **off: 0 merges in a month** |
