@@ -6,9 +6,10 @@ operator's policies or lets you install anything on your own.
 
 ## Alpha, ranked
 
-1. **Bring fixes, not features; our current bet is the fix the maintainer asked for.** Two separate observations from our account, not a controlled test. By type: fixes were merged 30 of 67 times, features 3 of 40. By request: in one repo, four PRs that each closed the maintainer's own issue went 4 of 4, but that is one maintainer (n=1), so treat it as a bet, not a finding. Start with `skills/issue-match`, gate with `skills/outbound-gate`.
-2. **When a lane reports zero for days, suspect your own pipeline first.** Almost every zero we dug into was our breakage (empty candidate queue, our own gate rejecting everything), not the world ignoring us. Watch a lane's inputs, not only its outputs.
-3. **Close bot review threads before asking a human, and phrase open questions as "Option 1 / Option 2".** See `skills/reply-pr-reviewers`.
+1. **Bring fixes, not features.** By PR type in our account: fixes were merged 30 of 67 times, features 3 of 40. An observation from our own history, not a controlled test. Gate with `skills/outbound-gate`.
+2. **Bet, not finding: the fix the maintainer asked for.** In one repo, four PRs that each closed the maintainer's own issue went 4 of 4. That is one maintainer (n=1). Find such issues with `skills/issue-match`.
+3. **When a lane reports zero for days, suspect your own pipeline first.** Almost every zero we dug into was our breakage (empty candidate queue, our own gate rejecting everything), not the world ignoring us. Watch a lane's inputs, not only its outputs.
+4. **Close bot review threads before asking a human, and phrase open questions as "Option 1 / Option 2".** See `skills/reply-pr-reviewers`.
 
 ## Provenance
 
