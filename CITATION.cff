@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use github-growth in research or software, please cite it as below."
+title: "github-growth"
+type: software
+authors:
+  - family-names: Dziatkovskii
+    given-names: Anton
+    orcid: "https://orcid.org/0000-0001-7408-3054"
+    affiliation: "Palo Alto AI Research Lab"
+repository-code: "https://github.com/tonydzi/github-growth"
+url: "https://github.com/tonydzi/github-growth"
+abstract: >-
+  Six agent skills built on gh and jq for contributing to other people's GitHub repos without spamming them, plus the catalog of 33 scheduled agent lanes we ran Aug-Nov 2026 with their real results.
