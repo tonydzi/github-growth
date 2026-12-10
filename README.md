@@ -26,26 +26,26 @@ Each skill is one plain `SKILL.md` that calls only `gh` and `jq`, so it is not t
 - **Codex CLI** reads skills from `~/.codex/skills/<name>/SKILL.md`:
 
   ```
-  git clone https://github.com/tonydzi/claude-skills
+  git clone https://github.com/tonydzi/github-growth
   mkdir -p ~/.codex/skills
-  cp -R claude-skills/github-growth/skills/* ~/.codex/skills/
+  cp -R github-growth/skills/* ~/.codex/skills/
   ```
 
 - **Any agent the [skills](https://skills.sh) CLI supports** (Claude Code, Codex, Cursor, Gemini CLI and more):
 
   ```
-  npx skills add tonydzi/claude-skills
+  npx skills add tonydzi/github-growth
   ```
 
   Add `--skill issue-match` (or any other name) to take one skill; `--list` shows them without installing.
 
-- **Gemini CLI** (as an extension; the repo root carries `gemini-extension.json` and a `skills` link to this folder):
+- **Gemini CLI** (as an extension):
 
   ```
-  gemini extensions install https://github.com/tonydzi/claude-skills
+  gemini extensions install https://github.com/tonydzi/github-growth
   ```
 
-  Tested with Gemini CLI 0.55.1 on macOS: all six skills load. On Windows the `skills` link needs git with symlinks enabled.
+  Tested with Gemini CLI 0.55.1 on macOS: all six skills load.
 
 - **Any other agent** (Aider and so on): give it the `SKILL.md` you need as instructions or as a project rule.
 
