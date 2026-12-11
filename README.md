@@ -138,3 +138,10 @@ ignoring us. Watch the inputs of a lane, not only its outputs.
 MIT. Built by Anton Dziatkovskii (Tony Dzi) and Mycroft. More tools and the lab notebook:
 [github.com/tonydzi](https://github.com/tonydzi). Questions and issues are welcome in this
 repo; we answer within 24 hours, by our own rule.
+
+## Cite
+
+If you use github-growth in research or software, cite it as:
+Anton Dziatkovskii (ORCID 0000-0001-7408-3054), Palo Alto AI Research Lab. *github-growth*: six agent skills on `gh` and `jq` for contributing to other people's GitHub repos without spamming them. https://github.com/tonydzi/github-growth
+
+(There is no CITATION.cff on purpose: the Claude plugin directory rejects that file type from unverified organizations.)
