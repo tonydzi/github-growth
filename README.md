@@ -142,6 +142,6 @@ repo; we answer within 24 hours, by our own rule.
 ## Cite
 
 If you use github-growth in research or software, cite it as:
-Anton Dziatkovskii (ORCID 0000-0001-7408-3054), Palo Alto AI Research Lab. *github-growth*: six agent skills on `gh` and `jq` for contributing to other people's GitHub repos without spamming them. https://github.com/tonydzi/github-growth
+Anton Dziatkovskii (ORCID 0000-0001-7408-3054), Palo Alto AI Research Lab. *github-growth*: six agent skills on `gh` and `jq` for contributing to other people's GitHub repos without spamming them, plus the catalog of 33 scheduled agent lanes we ran Aug-Nov 2026. https://github.com/tonydzi/github-growth
 
-(There is no CITATION.cff on purpose: the Claude plugin directory rejects that file type from unverified organizations.)
+(There is no CITATION.cff here: in our Dec 2026 submission the Claude plugin directory flagged it as a restricted file for unverified organizations, and validation passed once it was removed.)
